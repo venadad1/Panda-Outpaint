@@ -1,0 +1,5 @@
+{
+  "name": "Panda Outpaint",
+  "description": "A polished React application to outpaint images into various aspect ratios using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
